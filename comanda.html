@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comandă | Flora Amor</title>
+</head>
+
+<body bgcolor="#EDE0CE" link="black" vlink="black" alink="black">
+    <font face="Arial">
+
+        <p><a href="unisex.html">Back la parfumuri</a></p>
+
+        <center>
+            <h1>Plasează comanda</h1>
+            <p>Completează datele pentru livrare.</p>
+
+            <form action="mailto:cristigaju1@gmail.com" method="post" enctype="text/plain">
+
+                <p>
+                    <label for="nume">Numele tău:</label><br>
+                    <input type="text" id="nume" name="Nume" required>
+                </p>
+
+                <p>
+                    <label for="telefon">Numărul de telefon:</label><br>
+                    <input type="tel" id="telefon" name="Telefon" required>
+                </p>
+
+                <p>
+                    <label for="adresa">Adresa de livrare:</label><br>
+                    <textarea id="adresa" name="Adresa" rows="4" cols="30" required></textarea>
+                </p>
+
+                <p>
+                    <label for="parfum">Alege parfumul:</label><br>
+                    <select id="parfum" name="Parfum" required>
+                        <option value="">Alege un parfum</option>
+                        <option>Flora Verde</option>
+                        <option>Ambra Naturale</option>
+                        <option>Jardin Sauvage</option>
+                        <option>Bois d'Amour</option>
+                        <option>Éclat d'Aube</option>
+                        <option>Terre Florale</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="cantitate">Cantitate:</label><br>
+                    <input type="number" id="cantitate" name="Cantitate" min="1" value="1" required>
+                </p>
+
+                <p>
+                    <input type="submit" value="Trimite comanda">
+                </p>
+
+            </form>
+        </center>
+
+    </font>
+</body>
+</html>

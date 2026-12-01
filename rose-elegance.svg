@@ -1,0 +1,27 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+<defs>
+  <radialGradient id="bg"><stop stop-color="#fffaf2"/><stop offset="1" stop-color="#e9dccb"/></radialGradient>
+  <linearGradient id="glass" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fffdf8" stop-opacity=".95"/><stop offset=".45" stop-color="#ead0cf" stop-opacity=".8"/><stop offset="1" stop-color="#b79870" stop-opacity=".92"/></linearGradient>
+  <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#e7d0a6"/><stop offset="1" stop-color="#9b784d"/></linearGradient>
+  <filter id="shadow" x="-.5" y="-.5" width="2" height="2"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="900" height="900" fill="url(#bg)"/>
+<ellipse cx="450" cy="727" rx="211" ry="35" fill="#76634d" opacity=".23" filter="url(#shadow)"/>
+<ellipse cx="450" cy="713" rx="172" ry="21" fill="#8b755c" opacity=".2"/>
+<!-- cap -->
+<rect x="381" y="166" width="138" height="104" rx="13" fill="#342d26"/>
+<rect x="398" y="179" width="15" height="75" rx="7" fill="#ffffff" opacity=".08"/>
+<rect x="371" y="257" width="158" height="35" rx="7" fill="url(#gold)"/>
+<!-- bottle -->
+<path d="M355 284 Q355 267 375 267 H525 Q545 267 545 284 V355 Q545 373 562 386 Q602 414 602 458 V668 Q602 707 563 707 H337 Q298 707 298 668 V458 Q298 414 338 386 Q355 373 355 355 Z" fill="url(#glass)" stroke="#bba17f" stroke-width="4"/>
+<path d="M319 468 Q319 428 354 402 Q378 384 378 351 V292 H404 V356 Q404 394 373 421 Q343 447 343 478 V674 Q343 687 355 687 H337 Q319 687 319 668Z" fill="#fff" opacity=".38"/>
+<path d="M317 545 H583 V665 Q583 688 560 688 H340 Q317 688 317 665Z" fill="#c77f86" opacity=".2"/>
+<rect x="349" y="473" width="202" height="119" rx="4" fill="#f8f2e8" opacity=".88" stroke="#c9b28f"/>
+<text x="450" y="516" text-anchor="middle" font-family="Georgia,serif" font-size="17" letter-spacing="5" fill="#8a7662">CRISTI</text>
+<text x="450" y="548" text-anchor="middle" font-family="Georgia,serif" font-size="22" letter-spacing="3" fill="#342d26">PARFUMS</text>
+<line x1="399" y1="563" x2="501" y2="563" stroke="#b69b75" stroke-width="1.5"/>
+<text x="450" y="580" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" letter-spacing="3" fill="#766b60">EAU DE PARFUM</text>
+<text x="450" y="770" text-anchor="middle" font-family="Georgia,serif" font-size="25" letter-spacing="7" fill="#8a7662">ROSE ÉLÉGANCE</text>
+<text x="450" y="806" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" letter-spacing="4" fill="#9a8874">50 ml · SOFT &amp; FLORAL</text>
+</svg>
+
